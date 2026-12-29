@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" role="img" aria-label="cxzxx783 — 克制地造一些好用的东西">
+  <defs>
+    <style>
+      .root {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+      }
+      .canvas { fill: #f3f6fb; }
+      .card { fill: rgba(255, 255, 255, 0.72); }
+      .card-stroke { stroke: url(#specLight); }
+      .pill { fill: rgba(255, 255, 255, 0.65); stroke: rgba(15, 23, 42, 0.09); }
+      .title { fill: #0f172a; font-size: 38px; font-weight: 700; letter-spacing: -0.025em; }
+      .sub { fill: #42526b; font-size: 16px; font-weight: 450; }
+      .pill-text { fill: #475569; font-size: 12px; font-weight: 500; }
+      .handle-meta { fill: #64748b; font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; }
+      .orb-a { fill: url(#orbLightA); }
+      .orb-b { fill: url(#orbLightB); }
+      .orb-c { fill: url(#orbLightC); }
+      .dot { fill: #0d9488; }
+      .dot-halo { fill: rgba(13, 148, 136, 0.2); }
+      .irid-edge { stroke: url(#iridLight); opacity: 0.68; }
+      .ring-geo { stroke: rgba(15, 23, 42, 0.07); fill: none; }
+
+      @media (prefers-color-scheme: dark) {
+        .canvas { fill: #0b101b; }
+        .card { fill: rgba(20, 27, 45, 0.72); }
+        .card-stroke { stroke: url(#specDark); }
+        .pill { fill: rgba(255, 255, 255, 0.06); stroke: rgba(255, 255, 255, 0.12); }
+        .title { fill: #f1f5f9; }
+        .sub { fill: #b6c2d6; }
+        .pill-text { fill: #cbd5e1; }
+        .handle-meta { fill: #8b99b0; }
+        .orb-a { fill: url(#orbDarkA); }
+        .orb-b { fill: url(#orbDarkB); }
+        .orb-c { fill: url(#orbDarkC); }
+        .dot { fill: #2dd4bf; }
+        .dot-halo { fill: rgba(45, 212, 191, 0.22); }
+        .irid-edge { stroke: url(#iridDark); opacity: 0.78; }
+        .ring-geo { stroke: rgba(255, 255, 255, 0.08); }
+      }
+    </style>
+
+    <radialGradient id="orbLightA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbLightB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbLightC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbDarkA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbDarkB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbDarkC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="specLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#cbd5e1" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="specDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.1" />
+    </linearGradient>
+
+    <linearGradient id="iridLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0" />
+      <stop offset="22%" stop-color="#6366f1" stop-opacity="0.7" />
+      <stop offset="52%" stop-color="#0ea5e9" stop-opacity="0.75" />
+      <stop offset="78%" stop-color="#2dd4bf" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="iridDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0" />
+      <stop offset="22%" stop-color="#818cf8" stop-opacity="0.85" />
+      <stop offset="52%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="78%" stop-color="#2dd4bf" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#c4b5fd" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="880" height="184" rx="22" />
+    </clipPath>
+  </defs>
+
+  <g class="root" clip-path="url(#heroClip)">
+    <!-- L0 Canvas -->
+    <rect class="canvas" x="0" y="0" width="880" height="184" rx="22" />
+
+    <!-- Ambient Light Orbs -->
+    <ellipse class="orb-a" cx="130" cy="24" rx="240" ry="150" />
+    <ellipse class="orb-b" cx="760" cy="148" rx="250" ry="160" />
+    <ellipse class="orb-c" cx="460" cy="190" rx="210" ry="110" />
+
+    <!-- Subtle geometric rings on right -->
+    <circle class="ring-geo" cx="776" cy="92" r="56" stroke-width="1" />
+    <circle class="ring-geo" cx="776" cy="92" r="88" stroke-width="1" stroke-dasharray="3 6" />
+
+    <!-- L1 Glass Panel -->
+    <rect class="card card-stroke" x="14" y="14" width="852" height="156" rx="18" stroke-width="1" />
+    <line class="irid-edge" x1="88" y1="14.5" x2="792" y2="14.5" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Eyebrow pill -->
+    <rect class="pill" x="42" y="38" width="166" height="26" rx="13" stroke-width="1" />
+    <circle class="dot-halo" cx="56" cy="51" r="5.5" />
+    <circle class="dot" cx="56" cy="51" r="2.8" />
+    <text class="pill-text" x="68" y="55">Web 应用 · 本地工具</text>
+
+    <!-- Handle & tagline -->
+    <text class="title" x="42" y="109">cxzxx783</text>
+    <text class="sub" x="42" y="140">克制地造一些好用的东西，保持轻盈与清晰。</text>
+
+    <!-- Right minimal meta -->
+    <text class="handle-meta" x="822" y="55" text-anchor="end">2026</text>
+    <rect class="pill" x="720" y="114" width="102" height="26" rx="13" stroke-width="1" />
+    <text class="pill-text" x="771" y="131" text-anchor="middle">02+ 展品</text>
+  </g>
+</svg>
